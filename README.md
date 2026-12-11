@@ -4,6 +4,8 @@ Application SupportDesk (volontairement vulnérable), observée avec Prometheus 
 
 Projet d'école (Epitech, 2e année) réalisé à trois : rendre une application observable, l'attaquer en local, et détecter ces attaques en temps réel.
 
+![Alertes Wazuh : brute force, scan, IDOR et usurpation d'IP détectés](docs/captures/02-liste-alertes-filtree.png)
+
 > **À lancer uniquement en local.** L'application est vulnérable exprès. Les mots de passe du dépôt sont des valeurs de démonstration (comptes du seed, valeurs par défaut publiques de Wazuh) : ne jamais les réutiliser.
 
 - **Détection** : règles Wazuh pour brute force, injection SQL, path traversal, scan, SSRF, IDOR et usurpation d'IP, reliées à MITRE ATT&CK
